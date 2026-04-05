@@ -1,0 +1,19 @@
+{
+  "name": "guiaperguntas",
+  "version": "1.0.0",
+  "description": "uma plataforma de perguntas e respostas ao estilo yahoo respostas",
+  "license": "ISC",
+  "author": "brayan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.19.1",
+    "sequelize": "^6.37.8"
+  }
+}
